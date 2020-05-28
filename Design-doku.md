@@ -1,6 +1,6 @@
-Sivuston ydintarkoitus on mahdollistaa käyttäjille heidän syömänsä ruoan ravintosisällön ja kalorien seurannan.
+Sivuston ydintarkoitus on mahdollistaa käyttäjille heidän syömänsä ruoan ravintosisällön ja kalorien seuranta.
 
-1. tason vaatimuksia on sisäänkirjautuminen, ruoan lisääminen päiväkirjaan, pystyä poistamaan ruoan päiväkirjasta, editoimaan ruoan tietoja, uuden ruoan luominen kantaan ja ruoan poistaminen kannasta.
+1. tason vaatimuksia on sisäänkirjautuminen järjestelmään salasanalla, syödyn ruoan lisääminen omaan päiväkirjaan, pystyminen poistamaan ruoan päiväkirjasta ja mahdollisuus editoida ruoan tietoja, uuden ruoan luominen kantaan ja ruoan poistaminen kannasta.
 
 2. tasolla reseptien luominen, henkilökohtaiset tavoitteet käyttäjälle esimerkiksi kalorit, hyvänlaatuiset rasvat ja proteiinit.
 
@@ -8,12 +8,12 @@ Tietorakenne
 
 Päivä - sisältää ruokailuja
 
-ruokailu sisältää id, ruoka ja määrä
+ruokailu sisältää kentät id, ruoka ja määrä
 
-ruoka sisältää id, valmistajan, kuvauksen, kalorit, hiilihydraatit, sokerin, kuidun, tyydyttyneet ja epätyydyttyneet rasvat, proteiinin.
+ruoka sisältää id, valmistajan, kuvauksen, kalorit, hiilihydraatit, sokerin, kuidun, tyydyttyneet ja epätyydyttyneet rasvat ja proteiinin.
 
 käyttäjä - id, käyttäjänimi, salasana, tavoitekalorit, hiilihydraatit, proteiini, rasva, tavoitepaino, päivät
 
 Tarvittavat näkymät
 
-1. vaiheessa Sisäänkirjautuminen, kalenterinäkymä, ruoan lisääminen kalenteriin, ruoan lisääminen kantaan.
+1. vaiheessa Sisäänkirjautuminen, kalenterinäkymä, syödyn ruoan lisääminen kalenteriin, uuden ruoan lisääminen kantaan.
