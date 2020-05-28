@@ -6,11 +6,13 @@ Sivuston ydintarkoitus on mahdollistaa käyttäjille heidän syömän ruoan ravi
 
 Tietorakenne
 
-Päivä - sisältää ruokailuja joissa on ruoka ja määrä
+Päivä - sisältää ruokailuja
+
+ruokailu sisältää id, ruoka ja määrä
 
 ruoka sisältää id, valmistajan, kuvauksen, kalorit, hiilihydraatit, sokerin, kuidun, tyydyttyneet ja epätyydyttyneet rasvat, proteiinin.
 
-käyttäjä - id, käyttäjänimi, salasana, tavoitekalorit, hiilihydraatit, proteiini, rasva, tavoitepaino
+käyttäjä - id, käyttäjänimi, salasana, tavoitekalorit, hiilihydraatit, proteiini, rasva, tavoitepaino, päivät
 
 Tarvittavat näkymät
 
