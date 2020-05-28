@@ -1,8 +1,8 @@
-Sivuston ydintarkoitus on mahdollistaa käyttäjille heidän syömän ruoan ravintosisällön ja kalorien seurannan.
+Sivuston ydintarkoitus on mahdollistaa käyttäjille heidän syömänsä ruoan ravintosisällön ja kalorien seurannan.
 
-1. tason vaatimuksia on sisäänkirjautuminen, ruoan lisääminen päiväkirjaan, poistamaan ruoan päiväkirjasta, editoimaan ruokaa, ruoan luominen ja poistaminen kannasta.
+1. tason vaatimuksia on sisäänkirjautuminen, ruoan lisääminen päiväkirjaan, pystyä poistamaan ruoan päiväkirjasta, editoimaan ruoan tietoja, uuden ruoan luominen kantaan ja ruoan poistaminen kannasta.
 
-2. tasolla reseptien luominen, henkilökohtaiset tavoitteet käyttäjälle.
+2. tasolla reseptien luominen, henkilökohtaiset tavoitteet käyttäjälle esimerkiksi kalorit, hyvänlaatuiset rasvat ja proteiinit.
 
 Tietorakenne
 
