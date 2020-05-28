@@ -9,3 +9,7 @@ Tietorakenne
 Päivä - sisältää ruokailuja joissa on ruoka ja määrä
 
 ruoka sisältää valmistajan, kuvauksen, kalorit, hiilihydraatit, sokerin, kuidun, tyydyttyneet ja epätyydyttyneet rasvat, proteiinin.
+
+Tarvittavat näkymät
+
+1. vaiheessa Sisäänkirjautuminen, kalenterinäkymä, ruoan lisääminen kalenteriin, ruoan lisääminen kantaan.
