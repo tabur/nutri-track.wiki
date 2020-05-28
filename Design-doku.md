@@ -1,4 +1,11 @@
 Sivuston ydintarkoitus on mahdollistaa käyttäjille heidän syömän ruoan ravintosisällön ja kalorien seurannan.
 
-1. tason vaatimuksia on sisäänkirjautuminen, ruoan lisääminen päiväkirjaan, poistamaan ruoan päiväkirjasta, editoimaan ruokaa.
+1. tason vaatimuksia on sisäänkirjautuminen, ruoan lisääminen päiväkirjaan, poistamaan ruoan päiväkirjasta, editoimaan ruokaa, ruoan luominen ja poistaminen kannasta.
 
+2. tasolla reseptien luominen.
+
+Tietorakenne
+
+Päivä - sisältää ruokailuja joissa on ruoka ja määrä
+
+ruoka sisältää kalorit, hiilihydraatit, tyydyttyneet ja epätyydyttyneet rasvat, proteiinin.
