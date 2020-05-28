@@ -2,7 +2,7 @@ Sivuston ydintarkoitus on mahdollistaa käyttäjille heidän syömän ruoan ravi
 
 1. tason vaatimuksia on sisäänkirjautuminen, ruoan lisääminen päiväkirjaan, poistamaan ruoan päiväkirjasta, editoimaan ruokaa, ruoan luominen ja poistaminen kannasta.
 
-2. tasolla reseptien luominen.
+2. tasolla reseptien luominen, henkilökohtaiset tavoitteita käyttäjälle.
 
 Tietorakenne
 
