@@ -8,4 +8,4 @@ Tietorakenne
 
 Päivä - sisältää ruokailuja joissa on ruoka ja määrä
 
-ruoka sisältää kalorit, hiilihydraatit, tyydyttyneet ja epätyydyttyneet rasvat, proteiinin.
+ruoka sisältää valmistajan, kuvauksen, kalorit, hiilihydraatit, sokerin, kuidun, tyydyttyneet ja epätyydyttyneet rasvat, proteiinin.
