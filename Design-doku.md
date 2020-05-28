@@ -8,9 +8,9 @@ Tietorakenne
 
 Päivä - sisältää ruokailuja joissa on ruoka ja määrä
 
-ruoka sisältää valmistajan, kuvauksen, kalorit, hiilihydraatit, sokerin, kuidun, tyydyttyneet ja epätyydyttyneet rasvat, proteiinin.
+ruoka sisältää id, valmistajan, kuvauksen, kalorit, hiilihydraatit, sokerin, kuidun, tyydyttyneet ja epätyydyttyneet rasvat, proteiinin.
 
-käyttäjä - käyttäjänimi, salasana, tavoitekalorit, hiilihydraatit, proteiini, rasva, tavoitepaino
+käyttäjä - id, käyttäjänimi, salasana, tavoitekalorit, hiilihydraatit, proteiini, rasva, tavoitepaino
 
 Tarvittavat näkymät
 
