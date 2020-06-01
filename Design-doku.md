@@ -17,3 +17,7 @@ käyttäjä - id, käyttäjänimi, salasana, tavoitekalorit, hiilihydraatit, pro
 Tarvittavat näkymät
 
 1. vaiheessa Sisäänkirjautuminen, kalenterinäkymä, syödyn ruoan lisääminen kalenteriin, uuden ruoan lisääminen kantaan.
+
+2. vaihe reseptin luominen
+
+3. vaihe Tilastonäkymä D3.js, data driven documents
