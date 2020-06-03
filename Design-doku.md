@@ -20,42 +20,42 @@ Ruoka sisältää id, valmistajan, kuvauksen, kalorit, hiilihydraatit, sokerin, 
 
 Käyttäjä - id, sähköposti, salasana, tavoitekalorit, hiilihydraatit, proteiini, rasva, tavoitepaino, , vyötärönympärys, rinnanympärys, niskanympärys, päivät. Sähköposti ajaa käyttäjätunnuksen asiaa
 
-Day
-  date Date
-  meal meal
+> Day
+>   date Date
+>   meal meal
 
-Meal
-  id
-  food food
-  amount int
+> Meal
+>   id
+>   food food
+>   amount int
 
-Food
-  id
-  manufacturer varchar
-  description varchar
-  energy int
-  carbs int
-  sugar int
-  fiber int
-  fat int
-  saturated int
-  unsaturated int
-  protein int
-  salt int
+> Food
+>   id
+>   manufacturer varchar
+>   description varchar
+>   energy int
+>   carbs int
+>   sugar int
+>   fiber int
+>   fat int
+>   saturated int
+>   unsaturated int
+>   protein int
+>   salt int
 
-User
-  id
-  email varchar
-  password varchar
-  targetenergy int
-  targetprotein int
-  targetfat int
-  targetcarbs int
-  targetweight int
-  waist int
-  chest int
-  neck int
-  days day  
+> User
+>   id
+>   email varchar
+>   password varchar
+>   targetenergy int
+>   targetprotein int
+>   targetfat int
+>   targetcarbs int
+>   targetweight int
+>   waist int
+>   chest int
+>   neck int
+>   days day  
 
 # Frontend
 
