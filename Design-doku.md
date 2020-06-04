@@ -8,7 +8,12 @@ Sivuston ydintarkoitus on mahdollistaa käyttäjille heidän syömänsä ruoan r
 
 2. tasolla reseptien luominen, henkilökohtaiset tavoitteet käyttäjälle kuten tavoitepaino, päivittäiset kalorit, rasvat ja proteiinit.
 
+## Hakemistorakenne
+
+Varmaan paras että seurataan kurssin mallia, eli erilliset backend and frontend kansiot juuressa, ja frontendin alla public, src ja layout.
+
 # Backend
+
 
 ## Tietorakenne
 
