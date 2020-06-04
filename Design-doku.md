@@ -16,7 +16,7 @@ Varmaan paras että seurataan kurssin mallia, eli erilliset backend and frontend
 
 ## Käytetyt teknologiat
 
-React ja express varmaankin, entä muuta?
+React, node ja express varmaankin, mutta mites kanta?
 
 # Backend
 
