@@ -83,10 +83,15 @@ Energia on parasta tallentaa jouleina ja näyttää käyttäjän preferenssin mu
 ## Toiminnallisuus
 
 ### Päivänäkymä
-![Kalenteri layout](https://i.imgur.com/BWGVDgG.png)
+![Kalenteri layout](https://i.imgur.com/VfS83y3.png)
 
 Ruokalistan yläpuolella olevat nuolet menevät edelliseen ja seuraavaan päivään. Keskellä olevaa päivämäärää painamalla saa esiin kalenterin, josta voi siirtyä pidemmälle helpommin. Ruokalistan ruoan nimeä klikkaamalla aukeaa popup josta voi editoida ruoan määrää. Add food aukaisee ruoan lisäys näkymän. Rivin lopussa olevaa äksää painamalla rivi poistetaan.
 
 Ruokalistan rivin ravintotiedot perustuvat ruoan per 100g arvoihin, joista ruoan määrän mukaan lasketaan rivin arvot. Kokonaismäärään ynnätään jokaisen pystyrivin arvot.
+
+### Ruoan lisäys
+![ruoan lisäys leiska](https://i.imgur.com/jTjvI6p.png)
+
+Pakollisia kenttiä on toinen energioista, carbs, fat ja protein. Muut voi olla tyhjiä. 
 
 ## Validaatio
