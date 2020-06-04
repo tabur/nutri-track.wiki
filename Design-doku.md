@@ -79,3 +79,14 @@ Energia on parasta tallentaa jouleina ja näyttää käyttäjän preferenssin mu
 2. vaihe reseptin luominen
 
 3. vaihe Tilastonäkymä D3.js, data driven documents
+
+## Toiminnallisuus
+
+### Päivänäkymä
+![Kalenteri layout](https://i.imgur.com/BWGVDgG.png)
+
+Ruokalistan yläpuolella olevat nuolet menevät edelliseen ja seuraavaan päivään. Keskellä olevaa päivämäärää painamalla saa esiin kalenterin, josta voi siirtyä pidemmälle helpommin. Ruokalistan ruoan nimeä klikkaamalla aukeaa popup josta voi editoida ruoan määrää. Add food aukaisee ruoan lisäys näkymän.
+
+Ruokalistan rivin ravintotiedot perustuvat ruoan per 100g arvoihin, joista ruoan määrän mukaan lasketaan rivin arvot. Kokonaismäärään ynnätään jokaisen pystyrivin arvot.
+
+## Validaatio
