@@ -54,6 +54,7 @@ Energia on parasta tallentaa jouleina ja näyttää käyttäjän preferenssin mu
     targetfat int
     targetcarbs int
     targetweight int
+    targetrate int
     waist int
     chest int
     neck int
