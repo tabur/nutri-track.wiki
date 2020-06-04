@@ -2,18 +2,23 @@
 
 Sivuston ydintarkoitus on mahdollistaa käyttäjille heidän syömänsä ruoan ravintosisällön ja kalorien seuranta sekä painonhallinta.
 
+# Yleistä
+
 ## Toiminnallisuusvaatimukset
 
 1. tason vaatimuksia on sisäänkirjautuminen järjestelmään salasanalla, syödyn ruoan lisääminen omaan päiväkirjaan, pystyminen poistamaan ruoan päiväkirjasta ja mahdollisuus editoida ruoan tietoja, uuden ruoan luominen kantaan ja ruoan poistaminen kannasta.
 
 2. tasolla reseptien luominen, henkilökohtaiset tavoitteet käyttäjälle kuten tavoitepaino, päivittäiset kalorit, rasvat ja proteiinit.
 
-## Hakemistorakenne
+## Hakemisto- ja tiedostorakenne
 
-Varmaan paras että seurataan kurssin mallia, eli erilliset backend and frontend kansiot juuressa, ja frontendin alla public, src ja layout.
+Varmaan paras että seurataan kurssin mallia, eli erilliset backend and frontend kansiot juuressa, ja frontendin alla public, src ja layout. Backendin rakenne tbd. Koitetaan myös pitää kiinni siitä, että jokaisessa tiedostossa on vaan 1 luokka / komponentti että pysyy systeemi paremmin hahmotettavana.
+
+## Käytetyt teknologiat
+
+React ja express varmaankin, entä muuta?
 
 # Backend
-
 
 ## Tietorakenne
 
