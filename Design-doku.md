@@ -16,9 +16,11 @@ Päivä - sisältää päivämäärän ja ruokailuja
 
 Ruokailu sisältää kentät id, ruoka ja määrä
 
-Ruoka sisältää id, valmistajan, kuvauksen, kalorit, hiilihydraatit, sokerin, kuidun, rasvan kokonaismäärän ja tyydyttyneet ja epätyydyttyneet rasvat ja proteiinin. Sokeria ja kuitua ei voi olla yli hiilihydraattien kokonaismäärää, kuten ei myöskään eriteltyjä rasvoja enempää kuin kokonaisrasvaa.
+Ruoka sisältää id, valmistajan, kuvauksen, energia, hiilihydraatit, sokerin, kuidun, rasvan kokonaismäärän ja tyydyttyneet ja epätyydyttyneet rasvat, proteiinin ja suolan. Sokeria ja kuitua ei voi olla yli hiilihydraattien kokonaismäärää, kuten ei myöskään eriteltyjä rasvoja enempää kuin kokonaisrasvaa. Kentistä id, valmistaja, kuvaus, energia, hiilarit, rasva ja proteiini ovat vaadittuja. Arvot eivät saa olla negatiivisia.
 
-Käyttäjä - id, sähköposti, salasana, tavoitekalorit, hiilihydraatit, proteiini, rasva, tavoitepaino, , vyötärönympärys, rinnanympärys, niskanympärys, päivät. Sähköposti ajaa käyttäjätunnuksen asiaa
+Käyttäjä - id, sähköposti, salasana, tavoitekalorit, hiilihydraatit, proteiini, rasva, tavoitepaino, tavoite muutostahti, vyötärönympärys, rinnanympärys, niskanympärys, päivät. Sähköposti ajaa käyttäjätunnuksen asiaa. Ainoastaan id, sähköposti ja salasana ovat pakollisia kenttiä. Muutostahti on kiloa viikossa ja voi olla negatiivinen.
+
+Energia on parasta tallentaa jouleina ja näyttää käyttäjän preferenssin mukaan joko jouleina tai kaloreina. Muunnos on 1 cal = 4.184J.
 
     Day
     date Date
