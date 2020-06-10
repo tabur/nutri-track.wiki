@@ -36,7 +36,7 @@ Energia on parasta tallentaa jouleina ja näyttää käyttäjän preferenssin mu
 
     Day
     date Date
-    meal meal
+    meal Meal
 
     Meal
     id UUID
@@ -45,6 +45,7 @@ Energia on parasta tallentaa jouleina ja näyttää käyttäjän preferenssin mu
 
     Food
     id UUID
+    info json {
     manufacturer text
     description text
     energy float
@@ -56,6 +57,7 @@ Energia on parasta tallentaa jouleina ja näyttää käyttäjän preferenssin mu
     unsaturated float
     protein float
     salt float
+    }
 
     User
     id UUID
