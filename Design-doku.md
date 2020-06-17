@@ -6,9 +6,9 @@ Sivuston ydintarkoitus on mahdollistaa käyttäjille heidän syömänsä ruoan r
 
 ## Toiminnallisuusvaatimukset
 
-1. tason vaatimuksia on sisäänkirjautuminen järjestelmään salasanalla, syödyn ruoan lisääminen omaan päiväkirjaan, pystyminen poistamaan ruoan päiväkirjasta ja uuden ruoan luominen ja ruoan poistaminen kannasta sekä ruoan tietojen editoiminen.
+1. tason vaatimuksia on sisäänkirjautuminen järjestelmään salasanalla, syödyn ruoan lisääminen omaan päiväkirjaan, pystyminen poistamaan ruoan päiväkirjasta ja uuden ruoan luominen.
 
-2. tasolla reseptien luominen, henkilökohtaiset tavoitteet käyttäjälle kuten tavoitepaino, päivittäiset kalorit, rasvat ja proteiinit, paljon käytetyt ruoat näkymä aterian lisäämiseen.
+2. tasolla reseptien luominen, henkilökohtaiset tavoitteet käyttäjälle kuten tavoitepaino, päivittäiset kalorit, rasvat ja proteiinit, paljon käytetyt ruoat näkymä aterian lisäämiseen, ruoan poistaminen kannasta sekä ruoan tietojen editoiminen.
 
 ## Hakemisto- ja tiedostorakenne
 
